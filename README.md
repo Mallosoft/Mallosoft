@@ -1,5 +1,5 @@
-## Hi there 👋
-
+# Aaron Mallory
+## Currently working on many projects, at present seeking an internship/career in research and development, specifically in machine psychology using psycho- and neurolinguistic approaches.
 <!--
 **Mallosoft/Mallosoft** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
