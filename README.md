@@ -5,5 +5,7 @@ Current student at Mercer University: B.S. in IT and Informatics, Certificate in
 Seeking an internship as a pivot into a career in research and development. 
 
 - Machine psychology using psycho- and neurolinguistic approaches.
+- Comparison of languages at large scales to find commonalities, especially between fundamentally distinct systems.
+
 
 Will I be your company's glass slipper?
