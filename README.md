@@ -6,5 +6,5 @@
 Here are some ideas to get you started:-->
 
 - Specific interests include:
-  -- studying machine psychology using psycho- and neurolinguistic approaches.
+  * studying machine psychology using psycho- and neurolinguistic approaches.
 
