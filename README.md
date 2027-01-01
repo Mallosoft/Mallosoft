@@ -8,6 +8,4 @@ Seeking an internship as a pivot into a career in research and development.
 - Finding "seams" in the black box through LLMs' internal representations of language and communication, "states of mind," and outputs.
 - Analytical comparison of languages at large scales to find commonalities, especially between fundamentally distinct systems.
 - Homogenization of language caused by excessive use of and reliance on LLMs.
-
-
-Will I be your company's glass slipper?
+- Security risk and vulnerability research, especially as a result of increasing sophistication of LLMs.
